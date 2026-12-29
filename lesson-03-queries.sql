@@ -13,3 +13,5 @@ WHERE director not like "%John Lasseter%";
 -- Find all the WALL-* movies
 SELECT * FROM movies
 WHERE title like "%WALL-";
+
+-- just dance
